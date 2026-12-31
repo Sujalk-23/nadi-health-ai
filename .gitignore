@@ -1,0 +1,41 @@
+# Environment variables & secrets (NEVER commit)
+.env
+.env.local
+.env.*.local
+react-app/.env
+react-app/.env.local
+react-app/.env.*.local
+!react-app/.env.example
+
+# Python & Virtual environments
+nadi_env/
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Database (contains private patient data)
+nadi.db
+*.db
+*.sqlite
+*.sqlite3
+
+# React
+react-app/node_modules/
+react-app/build/
+
+# Keys, certificates & logs
+*.key
+*.pem
+*.p12
+*.log
+
+# Editor / OS temporary files
+tempCodeRunnerFile.py
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
